@@ -1,0 +1,40 @@
+{
+  "Maleeha": [
+    {
+      "timestamp": "2026-05-16T02:03:18.054924",
+      "patient_name": "maleeha_zulfiqar",
+      "gender": "Female",
+      "age": 33,
+      "glucose": 120,
+      "bp": 72,
+      "bmi": 32.0,
+      "pregnancies": 1,
+      "skin": 23,
+      "insulin": 79,
+      "dpf": 0.47,
+      "rule_pred": 0,
+      "rule_score": 2,
+      "ml_pred": 0,
+      "ml_prob": 0.0601
+    }
+  ],
+  "maliha": [
+    {
+      "timestamp": "2026-05-16T02:32:05.094859",
+      "patient_name": "maleeha",
+      "gender": "Female",
+      "age": 33,
+      "glucose": 120,
+      "bp": 72,
+      "bmi": 32.0,
+      "pregnancies": 1,
+      "skin": 23,
+      "insulin": 79,
+      "dpf": 0.47,
+      "rule_pred": 0,
+      "rule_score": 2,
+      "ml_pred": 0,
+      "ml_prob": 0.0601
+    }
+  ]
+}
